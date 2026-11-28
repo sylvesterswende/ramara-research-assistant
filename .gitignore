@@ -1,0 +1,38 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Secrets & Environment Configuration
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets.toml
+.streamlit/secrets.toml
+
+# Local Runtime Databases, Vector Indexes, Uploaded PDFs & Generated Outputs
+data/
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+ramara_verified_session_output.json
+
+# OS & Editor Metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
